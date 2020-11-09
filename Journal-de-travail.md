@@ -1,3 +1,10 @@
+## 4 novembre 2020
+J'ai rajouter le fait de pouvoir sélectionner plusieurs notes, puis de pouvoir toutes les modifier / supprimer d'un coup.
+
+J'ai aussi recréer plusieurs des designs proposés en SVG. C'est pas aussi facile que ça en a l'air de le faire à la main, mais j'ai fini par réussir. (ça donne un code comme: `m -10 -10 a 1 1 1 0 1 20 10 q -4 8 -30 10 q 4 -7 10 -20 z`, ce qui rends le design de la goute allongé)
+
+J'ai aussi intégré le prototype du design à la tablature, puis modifié le menu contextuel pour pouvoir choisir gauche neutre droite.
+
 ## 27 octobre 2020
 J'ai ajouter la library audiosynth.js pour pouvoir jouer les notes et accords de l'harpejji.
 Mais je me suis assez vite rendu compte que cette library était assez limité et comportait quelques bugs. Notamment sur Safari ou iOS, sans parler de la saturation du son lorsqu'un accord est joué.
