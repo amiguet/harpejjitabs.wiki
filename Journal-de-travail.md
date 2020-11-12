@@ -1,4 +1,18 @@
-## 4 novembre 2020
+## 10 novembre 2020
+J'ai refactoriser l'exportation en SVG. Il est maintenant bien plus propre. Avant j'appliquais les transformation (scale et translate) directement sur le SVG, l'enregistrait puis remettait les anciennes transformations. Je devais aussi être sûr qu'il n'y ai aucun text field actif sur le svg, et donc devait attendre minimum 200 ms le temps que l'animations les enlève...
+Maintenant je fais une copie du SVG dans une iFrame temporaire, ce qui me permet de travailler librement dessus. je peux par exemple complètement enlever le champ titre et adapter la taille du svg si celui-ci est vide, je peux aussi enlever plein de données vue.js inutile pour le svg, ainsi que pleins de tag svg invisible.
+
+Pour comparaison, pour la même tablature:
+|        | Ancien SVG                 | Nouveau SVG              |
+|--------|----------------------------|--------------------------|
+| Taille | 118'292 bytes / caractères | 7'126 bytes / caractères |
+
+C'est quasiment invisible pour l'utilisateur, mais c'est quand même une grosse amélioration.
+
+
+
+
+## 3 novembre 2020
 J'ai rajouter le fait de pouvoir sélectionner plusieurs notes, puis de pouvoir toutes les modifier / supprimer d'un coup.
 
 J'ai aussi recréer plusieurs des designs proposés en SVG. C'est pas aussi facile que ça en a l'air de le faire à la main, mais j'ai fini par réussir. (ça donne un code comme: `m -10 -10 a 1 1 1 0 1 20 10 q -4 8 -30 10 q 4 -7 10 -20 z`, ce qui rends le design de la goute allongé)
