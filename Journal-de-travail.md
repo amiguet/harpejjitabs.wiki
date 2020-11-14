@@ -1,5 +1,5 @@
 ## 10 novembre 2020
-J'ai refactoriser l'exportation en SVG. Il est maintenant bien plus propre. Avant j'appliquais les transformation (scale et translate) directement sur le SVG, l'enregistrait puis remettait les anciennes transformations. Je devais aussi être sûr qu'il n'y ai aucun text field actif sur le svg, et donc devait attendre minimum 200 ms le temps que l'animations les enlève...
+J'ai refactoriser l'exportation en SVG. Elle est maintenant bien plus propre. Avant j'appliquais les transformation (scale et translate) directement sur le SVG, l'enregistrait puis remettait les anciennes transformations. Je devais aussi être sûr qu'il n'y ai aucun text field actif sur le svg, et donc devait attendre minimum 200 ms le temps que l'animation les enlève...
 Maintenant je fais une copie du SVG dans une iFrame temporaire, ce qui me permet de travailler librement dessus. je peux par exemple complètement enlever le champ titre et adapter la taille du svg si celui-ci est vide, je peux aussi enlever plein de données vue.js inutile pour le svg, ainsi que pleins de tag svg invisible.
 
 Pour comparaison, pour la même tablature:
@@ -9,8 +9,8 @@ Pour comparaison, pour la même tablature:
 
 C'est quasiment invisible pour l'utilisateur, mais c'est quand même une grosse amélioration.
 
-
-
+J'ai aussi créer un nouveau module permettant de rajouter des raccourcis clavier.
+Pour l'instant il n'y a que 3 raccourcis (R pour reframe, M pour mute, P pour play)
 
 ## 3 novembre 2020
 J'ai rajouter le fait de pouvoir sélectionner plusieurs notes, puis de pouvoir toutes les modifier / supprimer d'un coup.
