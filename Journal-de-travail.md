@@ -1,3 +1,28 @@
+## 1 décembre 2020
+J'ai corrigé pleins de bugs:
+* Il y'avait quelques bugs aux niveaux des shortcuts, notamment des conflits par exemple ctrl+s et s ne pouvaient pas coexister. J'ai modifier un peu la structure pour que ça fonctionne
+* J'ai rajouter le raccourci ctrl+n, il fonctionne sur Mac OS, mais pas sûr pour les autres OS
+* Le titre est aussi ré-initialisé lorsque l'on crée un nouveau document
+* Le format de l'harpejji est sauvegardé
+* Une demande de confirmation est demandé lorsque l'on crée un nouveau document uniquement lorsqu'il y'a des données modifié non sauvegardé
+* J'ai modifié le design qui permettait de choisir la vitesse de lecture
+
+## 24 novembre 2020
+J'ai un peu retravaillé mon module de shortcuts pour qu'il puisse aussi prendre des shortcuts avec la touche ctrl ou cmd, selon le shortcut.
+
+J'ai modifié l'algorithme qui détermine la note selon sa position sur la tablature. Maintenant ça fonctionne avec les 3 tailles différentes, et il est à peine plus optimisé.
+
+J'ai fait en sorte que l'on puisse choisir la taille de l'harpejji lorsque l'on créé un nouveau document
+
+## 17 novembre 2020
+J'ai refactorisé la fonction CursorPoint, pour qu'elle soit centralisé, et beaucoup plus simple à utilisé. Cette fonction permet de transformer la position réelle de la souris, en coordonnée transformée du tag `<g>` choisi. Cette opération n'est pas si triviale car aucune fonction de base ne permet de le faire, et un tag `<g>` subit les transformations de tout ses parents.
+
+J'ai aussi corrigé quelques bugs:
+* Les marques réinitialisent leurs couleurs/text/design lorsqu'elle sont supprimée
+* Le design des marques est serialisé et sauvegardé
+* Bug ou des shortcuts se déclenchaient lorsque l'on éditait le titre
+* Rajout de nouveaux shortcuts
+
 ## 10 novembre 2020
 J'ai refactoriser l'exportation en SVG. Elle est maintenant bien plus propre. Avant j'appliquais les transformation (scale et translate) directement sur le SVG, l'enregistrait puis remettait les anciennes transformations. Je devais aussi être sûr qu'il n'y ai aucun text field actif sur le svg, et donc devait attendre minimum 200 ms le temps que l'animation les enlève...
 Maintenant je fais une copie du SVG dans une iFrame temporaire, ce qui me permet de travailler librement dessus. je peux par exemple complètement enlever le champ titre et adapter la taille du svg si celui-ci est vide, je peux aussi enlever plein de données vue.js inutile pour le svg, ainsi que pleins de tag svg invisible.
