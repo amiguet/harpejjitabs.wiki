@@ -1,3 +1,13 @@
+## 8 décembre 2020
+J'ai commencé l'aspect Progressive Web App.
+
+J'ai créer un "logo", que j'ai dû exporter dans toutes les tailles et formats différents.
+
+J'ai encore améliorer le système d'exportation.
+|        | Premier SVG                | Ancien SVG               | Nouveau SVG              |
+|--------|----------------------------|--------------------------|--------------------------|
+| Taille | 118'292 bytes / caractères | 7'126 bytes / caractères | 5038 bytes / caractères  |
+
 ## 1 décembre 2020
 J'ai corrigé pleins de bugs:
 * Il y'avait quelques bugs aux niveaux des shortcuts, notamment des conflits par exemple ctrl+s et s ne pouvaient pas coexister. J'ai modifier un peu la structure pour que ça fonctionne
