@@ -1,3 +1,6 @@
+## 15 décembre 2020
+J'ai fait pleins d'optimisations invisible, mais qui prennent beaucoup de temps, pour enfin  obtenir un score de 100 en performance, 100 en accessibilité, 100 en best practice, 100 en SEO et 100 en PWA selon Google Lighthouse. J'ai aussi configurer un service worker en utilisant les librairies Google Workbox.
+
 ## 8 décembre 2020
 J'ai commencé l'aspect Progressive Web App.
 
