@@ -1,3 +1,17 @@
+## 25 janvier 2021
+J’ai beaucoup optimisé le Service Worker pour modifier la façon dont il gère les fichiers en caches. J’ai aussi corrigé un peu problème de performance qui pouvait ralentir le scroll sur mobile.
+J’ai avancé sur le rapport
+
+## 19 janvier 2021
+J’ai rajouté une page d’information permettant d’afficher une courte description ainsi que les crédits. Cette page est disponible depuis la barre d’outil.
+J’ai aussi rajouté un petit bouton permettant de quitter plus facilement le mode recadrage.
+
+## 12 janvier 2021
+J’ai avancé le rapport et j’ai fait en sorte que l’on puisse déplacer un groupe de marques sélectionnées.
+Le déplacement n’était pas une tâche facile, mais en décomposant le problème en plusieurs petites parties indépendantes, la réalisation ne m’a pas posé trop de problème 
+J’ai aussi corrigé 1 bug qui affichait les notes aux mauvais endroit lorsque l’on sélectionnait l’Harpejji U16 todo
+J’ai rajouté la fonctionnalité qui permet d’afficher la taille de l’harpejji en haut à droite
+
 ## 15 décembre 2020
 J'ai fait pleins d'optimisations invisible, mais qui prennent beaucoup de temps, pour enfin  obtenir un score de 100 en performance, 100 en accessibilité, 100 en best practice, 100 en SEO et 100 en PWA selon Google Lighthouse. J'ai aussi configurer un service worker en utilisant les librairies Google Workbox.
 
